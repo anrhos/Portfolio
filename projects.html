@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Roshan Dahal - My Projects">
+    <title>Roshan Dahal | Projects</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="mobile-menu-btn" id="mobile-menu-btn">
+                <span></span><span></span><span></span>
+            </div>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="profile.html" class="nav-link">Profile</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="skills.html" class="nav-link">Skills</a></li>
+                <li><a href="projects.html" class="nav-link active">Projects</a></li>
+                <li><a href="achievements.html" class="nav-link">Achievements</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+                <li><a href="cv.html" class="btn btn-primary sm-btn">View CV</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section id="projects" class="section" style="padding-top: 120px; min-height: 80vh;">
+        <div class="container">
+            <h2 class="section-title">Featured <span class="accent">Projects</span></h2>
+            <div class="projects-grid">
+                
+                <article class="project-card">
+                    <div class="project-info">
+                        <span class="project-category">Web Project</span>
+                        <h3 class="project-title">Personal Web Portfolio</h3>
+                        <p class="project-desc">A responsive personal portfolio website built to showcase my skills and projects during my studies.</p>
+                        <div class="project-tags">
+                            <span>HTML</span> <span>CSS</span> <span>JavaScript</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project-card">
+                    <div class="project-info">
+                        <span class="project-category">Console Utility</span>
+                        <h3 class="project-title">Logic Puzzle Solver</h3>
+                        <p class="project-desc">A logic-based console application demonstrating object-oriented programming concepts and algorithms.</p>
+                        <div class="project-tags">
+                            <span>Java</span> <span>Python</span>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+            <div class="view-more-container">
+                <a href="#" class="btn btn-secondary">View More on GitHub</a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container footer-container">
+            <p class="copyright">&copy; <span id="year"></span> Roshan Dahal. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
